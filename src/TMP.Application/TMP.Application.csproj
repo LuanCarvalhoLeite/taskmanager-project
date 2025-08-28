@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TMP.Communication\TMP.Communication.csproj" />
+    <ProjectReference Include="..\TMP.Domain\TMP.Domain.csproj" />
+    <ProjectReference Include="..\TMP.Exception\TMP.Exception.csproj" />
+    <ProjectReference Include="..\TMP.Infrastructure\TMP.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
